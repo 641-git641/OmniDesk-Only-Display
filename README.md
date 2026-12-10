@@ -59,5 +59,6 @@ OmniDesk 是一套覆盖「客户咨询 → 智能问答 → 业务办理 → �
 | AI / 检索 | DeepSeek、火山方舟视觉模型、BGE-M3、BGE-Reranker-v2-M3、PGVector、Lucene、RAGAS |
 | 存储 / 基础设施 | MySQL 8、Redis / Redisson、PostgreSQL + pgvector、七牛云 Kodo、Docker Compose |
 
-## 想要了解项目，请点击以下链接
-https://github.com/no-banana-green/OmniDesk
+## 想要了解完整项目，请扫码进群
+<img width="206" height="207" alt="image" src="https://github.com/user-attachments/assets/9a8915b0-b570-4340-89d3-dbe008eb948c" />
+
