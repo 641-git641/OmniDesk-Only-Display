@@ -58,3 +58,6 @@ OmniDesk 是一套覆盖「客户咨询 → 智能问答 → 业务办理 → �
 | 前端 | React 19、TypeScript、ChatUI、Ant Design Pro、Ant Design X |
 | AI / 检索 | DeepSeek、火山方舟视觉模型、BGE-M3、BGE-Reranker-v2-M3、PGVector、Lucene、RAGAS |
 | 存储 / 基础设施 | MySQL 8、Redis / Redisson、PostgreSQL + pgvector、七牛云 Kodo、Docker Compose |
+
+## 想要了解项目，请点击以下链接
+https://github.com/no-banana-green/OmniDesk
